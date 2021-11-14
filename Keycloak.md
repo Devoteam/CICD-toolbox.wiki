@@ -1,5 +1,5 @@
 # Warnings
-#### Keycloak is set up as a [stand-alone server](https://www.keycloak.org/docs/7.0/server_installation/#_standalone-mode). Be aware of the limitations!
+#### Keycloak is set up as a [stand-alone server](https://www.keycloak.org/docs/latest/server_installation/#_standalone-mode). Be aware of the limitations!
 #### The system admin user has password Pa55w0rd as entered in the docker-compose file.
 #### Data is stored in a PostgreSQL database. The database name and credentials are part of the docker-compose file.
 #### All client-ids and secrets are part of files stored locally for debugging purposes.
