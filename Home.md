@@ -13,7 +13,7 @@ Git is used to enforce the 4-eyes principle when releasing new versions of confi
 
 The CICD-toolbox uses [Gitea](https://gitea.io/en-us/) as git server. Gitea is chosen because the open-source version of the CICD-toolbox should be able to run locally. Gitea is light weight and offers almost [all functionality](https://docs.gitea.io/en-us/comparison/) needed. 
 
-## [Keycloak](https://github.com/Devoteam/NetCICD-developer-toolbox/wiki/Keycloak)
+## [Keycloak](https://github.com/Devoteam/CICD-toolbox/wiki/Keycloak)
 The architecture of the CICD-toolbox is geared towards security by design and recovery in the case of a disaster. In this approach, IAM is separated into three separate pillars: Users to groups, groups to roles and roles to rights (authorization). The first pillar is dynamic, the latter two can be re-created from a pipeline script, as this contains the basic RBAC model towards the infrastructure, which is relatively stable and independent of the organization.
 
 Recovery in case of a disaster is then relatively easy. The pipeline can be re-created from code, containing the group to role mappings and the role to rights mappings. Managers can quickly recreate groups of their employees. 
