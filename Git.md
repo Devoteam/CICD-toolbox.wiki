@@ -22,18 +22,18 @@ Repository: NetCICD, NetCICD-developer-toolchain
 # Git governance #
 There is little overlap in knowledge when looking at the different teams in infrastructure. Moreover, the automation scripts each infrastructure platform team puts into git contains sensitive information other teams should probably not have access to. This is why you'd want to use different organisations in git.
 
-![Git governance](https://raw.githubusercontent.com/wiki/Devoteam/NetCICD-developer-toolbox/siloes.png)
+![Git governance](https://raw.githubusercontent.com/wiki/Devoteam/CICD-toolbox/siloes.png)
 
 Within each organisation, there can be multiple teams, such as security, datacenter and campus in networking. Or server, VM and container in compute.
 # How to use git #
-In order to start using the NetCICD Toolbox, you need to know how to use git. On this page a short introduction is given on how the Git can be used to achieve the goals described.
+In order to start using the CICD-toolbox, you need to know how to use git. On this page a short introduction is given on how the Git can be used to achieve the goals described.
 
 The first step is to understand the git workflow. As git is a revision control system, it makes it easy to work in a structured manner. Git distinguises a few important concepts:
 
 * Production code is in a branch called "Master" and production code is released in so-called releases. This makes it possible to guarantee that production code always works. For more info, see [this post](https://nvie.com/posts/a-successful-git-branching-model/).
 * When new code is developed, it is in a so-called "branch". Each developer has his own branch. As you can see from the image below, individual contributions are first created in separated branches, then merged into "Develop" and from "Develop" into "Master".
 
-![Git workflow](https://raw.githubusercontent.com/wiki/Devoteam/NetCICD-developer-toolbox/git-workflow.png)
+![Git workflow](https://raw.githubusercontent.com/wiki/Devoteam/CICD-toolbox/git-workflow.png)
 
 In order to start working on a new feature, you follow the following sequence
 
