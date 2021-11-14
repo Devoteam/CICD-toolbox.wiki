@@ -1,4 +1,4 @@
-#Retrieving the JSON Web Token (JWT)#
+# Retrieving the JSON Web Token (JWT) #
 
 The JWT can be retrieved with Wireshark. When you open Wireshark, start a capture on the active **brxxxxx** interface with IP addresses starting with 172.16.11. This is the VLAN where the containers communicate. You can quickly find the converstion by applying the following filter:
 
