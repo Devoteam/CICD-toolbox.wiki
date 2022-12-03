@@ -8,6 +8,12 @@ For us, this is also a playground in which we experiment, therefore:
 
 # This toolbox is **not intended for production use!**
 
+# Included tooling
+## [Vault](https://github.com/Devoteam/CICD-toolbox/wiki/Vault)
+As we need to log on to systems, we need secrets: usernames and passwords, digital identities, etc. [Hashicorp Vault](https://www.vaultproject.io/) is a PKI for digital identities and a Key Value store for usernames and passwords.
+
+We also use Keycloak for Single Sign On and so [the order in which this tooling is installed](https://github.com/Devoteam/CICD-toolbox/wiki/Installation)  matters a lot. 
+
 ## [Git](https://github.com/Devoteam/CICD-toolbox/wiki/Git)
 No data is - or rather - should be stored locally. Local data is not accessible for your peers. Instead, a revision control system should be used. In a revision control system you store your changes and collect review comments from your peers. The currently most used revision control system is called **git** and is available from multiple vendors and open-source repositories.
 
