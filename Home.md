@@ -17,7 +17,7 @@ If you start out with nothing and want to be operational fast, you need to split
 
 Login to applications is going towards Single-Sign-On (SSO), which leverages this situation: SSO tools such as Keycloak link back to a directory, where the user to group mapping is stored. 
 
-In the case of an emergency, this user to group mapping can be recreated on the back of a beer mat by any team lead, manager or team member. In the CICD Toolbox, we therefore use a very, very basic directory: [LLDAP](https://github.com/nitnelave/lldap), a very lightweight implementation where the basic groups you would expect in any IT organization, are configured. There is no nesting of groups.
+In the case of an emergency, this user to group mapping can be recreated on the back of a beer mat by any team lead, manager or team member. In the CICD Toolbox, we therefore use a very, very basic directory: [LLDAP](https://github.com/Devoteam/CICD-toolbox/wiki/LLDAP), a very lightweight implementation where the basic groups you would expect in any IT organization, are configured. There is no nesting of groups.
 
 
 
