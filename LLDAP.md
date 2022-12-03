@@ -13,10 +13,10 @@ Based upon a generic IT organization the following groups are created, each with
 |                | campus_dev_wifi  | campusdevwifi |
 | WAN            | wan_ops_oper     | wanoper       |
 |                | wan_ops_spec     | wanspec       |
-|                | wan_dev_core     | corearcitect  |
+|                | wan_dev_core     | coredesigner  |
 |                | wan_dev_edge     | edgedesigner  |
 | Datacenter     |
-| WAN        |
+
 | Field Services |
 | IAM            |
 | Office         |
