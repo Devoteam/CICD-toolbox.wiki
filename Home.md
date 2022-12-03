@@ -8,6 +8,19 @@ For us, this is also a playground in which we experiment, therefore:
 
 # This toolbox is **not intended for production use!**
 
+# Background
+When you are running IT services, such as any IT department of a company, there comes a point where you think: "What if we have to start from scratch? What would we do?". For some companies, this is no longer a hypothetical question. After a ransomware attack they were faced with exactly that Problem (capital P intended).
+
+What you want in both cases is to quickly spin up a newly created environment which is safe, maintainable and easy to use. There are several options here, such as [Otomi](https://otomi.io/), [Backstage](https://backstage.io/) and others, but these require an operational infrastructure. And the assumption here is you do no longer have that.
+
+If you start out with nothing and want to be operational fast, you need to split the work in pieces that can be prepared because they are relatively static, and parts that are dynamic. If you look at your infrastructure that way, a lot of stuff turns out to be, or can be made static. Application configuration is normally pretty static as this is linked to the processes in your organization. Application authorization is generally linked to application roles, not users as such. And thus also pretty static. And application roles link back to teams and thus to the organizational structure, which - hopefully - is also pretty static.
+
+Login to applications is going towards Single-Sign-On (SSO), which leverages this situation: SSO tools such as Keycloak link back to a directory, where the user to group mapping is stored. 
+
+In the case of an emergency, this user to group mapping can be recreated on the back of a beer mat by any team lead, manager or team member. In the CICD Toolbox, we therefore use a very, very basic directory: [LLDAP](https://github.com/nitnelave/lldap), a very lightweight implementation where the basic groups you would expect in any IT organization, are configured. There is no nesting of groups.
+
+
+
 # Included tooling
 ## [Vault](https://github.com/Devoteam/CICD-toolbox/wiki/Vault)
 As we need to log on to systems, we need secrets: usernames and passwords, digital identities, etc. [Hashicorp Vault](https://www.vaultproject.io/) is a PKI for digital identities and a Key Value store for usernames and passwords.
