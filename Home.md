@@ -1,8 +1,10 @@
 # Welcome to the CICD-toolbox wiki!
 
-The CICD-toolbox is a set of tools that help engineers get started with a CI/CD pipeline. It is intended as a starting point and intended for non-devops engineers that need the tooling, but have experienced that is is too difficult to set up such a tool chain themselves.
+The CICD-toolbox is a set of tools that can help getting started with a CI/CD pipeline. It is intended as a starting point and intended for non-devops engineers that need the tooling, but have experienced that is is too difficult to set up such a tool chain themselves.
 
 Devoteam is experienced in setting up such tool chains and through this repo we share that knowledge.
+
+For us, this is also a playground in which we experiment, therefore:
 
 # This toolbox is **not intended for production use!**
 
