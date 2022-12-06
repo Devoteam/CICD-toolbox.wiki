@@ -1,4 +1,3 @@
-# LLDAP
 In order to have the basic user to group mapping, and to prevent having to implement a complete org chart, the CICD Toolbox uses a [Lightweight LDAP server](https://github.com/nitnelave/lldap) with minimal configuration. 
 
 Based upon a generic IT organization the following groups are created, each with a single user:
